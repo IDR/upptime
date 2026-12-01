@@ -432,38 +432,6 @@
     }
   },
   {
-    "name": "IDR OME-NGFF sample plate",
-    "url": "https://uk1s3.embassy.ebi.ac.uk/idr/zarr/v0.4/idr0001A/2551.zarr/.zattrs",
-    "icon": "https://icons.duckduckgo.com/ip3/uk1s3.embassy.ebi.ac.uk.ico",
-    "slug": "idr-ome-ngff-sample-plate",
-    "status": "down",
-    "uptime": "99.24%",
-    "uptimeDay": "0.00%",
-    "uptimeWeek": "0.00%",
-    "uptimeMonth": "62.47%",
-    "uptimeYear": "96.87%",
-    "time": 958,
-    "timeDay": 0,
-    "timeWeek": 0,
-    "timeMonth": 982,
-    "timeYear": 949,
-    "dailyMinutesDown": {
-      "2026-11-30": 308,
-      "2026-11-29": 1440,
-      "2026-11-28": 1440,
-      "2026-11-27": 1440,
-      "2026-11-26": 1440,
-      "2026-11-25": 1440,
-      "2026-11-24": 1440,
-      "2026-11-23": 1440,
-      "2026-11-22": 1440,
-      "2026-11-21": 1440,
-      "2026-11-20": 1440,
-      "2026-11-19": 1440,
-      "2026-11-18": 295
-    }
-  },
-  {
     "name": "IDR tracking system",
     "url": "$IDR_REDMINE",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
