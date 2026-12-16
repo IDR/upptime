@@ -1,7 +1,7 @@
 url: $IDR_REDMINE
-status: down
-code: 502
-responseTime: 405
-lastUpdated: 2026-12-16T10:01:31.347Z
+status: up
+code: 200
+responseTime: 993
+lastUpdated: 2026-12-16T18:14:10.037Z
 startTime: 2021-11-25T13:32:01.000Z
 generator: Upptime <https://github.com/upptime/upptime>
