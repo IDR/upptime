@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/idr.openmicroscopy.org.ico",
     "slug": "idr",
     "status": "down",
-    "uptime": "99.43%",
-    "uptimeDay": "95.58%",
-    "uptimeWeek": "99.37%",
-    "uptimeMonth": "99.85%",
-    "uptimeYear": "97.96%",
+    "uptime": "99.39%",
+    "uptimeDay": "26.79%",
+    "uptimeWeek": "89.54%",
+    "uptimeMonth": "97.59%",
+    "uptimeYear": "97.77%",
     "time": 883,
-    "timeDay": 889,
+    "timeDay": 0,
     "timeWeek": 681,
-    "timeMonth": 704,
+    "timeMonth": 705,
     "timeYear": 911,
     "dailyMinutesDown": {
       "2026-01-04": 361,
@@ -43,7 +43,8 @@
       "2026-06-10": 212,
       "2026-10-11": 222,
       "2026-10-12": 597,
-      "2026-12-21": 64
+      "2026-12-22": 291,
+      "2026-12-21": 763
     }
   },
   {
@@ -52,21 +53,22 @@
     "icon": "https://icons.duckduckgo.com/ip3/itr.openmicroscopy.org.ico",
     "slug": "itr",
     "status": "down",
-    "uptime": "99.68%",
-    "uptimeDay": "95.91%",
-    "uptimeWeek": "99.42%",
-    "uptimeMonth": "99.87%",
-    "uptimeYear": "99.92%",
+    "uptime": "99.64%",
+    "uptimeDay": "27.11%",
+    "uptimeWeek": "89.59%",
+    "uptimeMonth": "97.60%",
+    "uptimeYear": "99.73%",
     "time": 1064,
-    "timeDay": 1298,
+    "timeDay": 0,
     "timeWeek": 1082,
-    "timeMonth": 1028,
-    "timeYear": 1095,
+    "timeMonth": 1037,
+    "timeYear": 1094,
     "dailyMinutesDown": {
       "2026-03-21": 198,
       "2026-05-31": 86,
       "2026-06-27": 60,
-      "2026-12-21": 59
+      "2026-12-22": 291,
+      "2026-12-21": 758
     }
   },
   {
@@ -75,18 +77,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/idr.openmicroscopy.org.ico",
     "slug": "idr-api",
     "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "96.25%",
-    "uptimeWeek": "99.46%",
-    "uptimeMonth": "99.88%",
-    "uptimeYear": "99.99%",
+    "uptime": "99.94%",
+    "uptimeDay": "27.45%",
+    "uptimeWeek": "89.64%",
+    "uptimeMonth": "97.62%",
+    "uptimeYear": "99.80%",
     "time": 366,
-    "timeDay": 666,
+    "timeDay": 0,
     "timeWeek": 531,
-    "timeMonth": 534,
-    "timeYear": 420,
+    "timeMonth": 538,
+    "timeYear": 421,
     "dailyMinutesDown": {
-      "2026-12-21": 54
+      "2026-12-22": 291,
+      "2026-12-21": 753
     }
   },
   {
@@ -95,18 +98,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/idr.openmicroscopy.org.ico",
     "slug": "idr-submission",
     "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "96.58%",
-    "uptimeWeek": "99.51%",
-    "uptimeMonth": "99.89%",
-    "uptimeYear": "99.99%",
-    "time": 321,
-    "timeDay": 665,
+    "uptime": "99.94%",
+    "uptimeDay": "27.78%",
+    "uptimeWeek": "89.68%",
+    "uptimeMonth": "97.63%",
+    "uptimeYear": "99.80%",
+    "time": 322,
+    "timeDay": 0,
     "timeWeek": 497,
-    "timeMonth": 523,
-    "timeYear": 396,
+    "timeMonth": 527,
+    "timeYear": 397,
     "dailyMinutesDown": {
-      "2026-12-21": 49
+      "2026-12-22": 291,
+      "2026-12-21": 748
     }
   },
   {
@@ -115,21 +119,22 @@
     "icon": "https://icons.duckduckgo.com/ip3/idr-analysis.openmicroscopy.org.ico",
     "slug": "idr-analysis",
     "status": "down",
-    "uptime": "99.68%",
-    "uptimeDay": "96.92%",
-    "uptimeWeek": "99.56%",
-    "uptimeMonth": "99.90%",
-    "uptimeYear": "99.94%",
-    "time": 875,
-    "timeDay": 1096,
+    "uptime": "99.65%",
+    "uptimeDay": "28.12%",
+    "uptimeWeek": "89.73%",
+    "uptimeMonth": "97.64%",
+    "uptimeYear": "99.75%",
+    "time": 876,
+    "timeDay": 0,
     "timeWeek": 1408,
-    "timeMonth": 1015,
-    "timeYear": 912,
+    "timeMonth": 1012,
+    "timeYear": 913,
     "dailyMinutesDown": {
       "2026-03-21": 130,
       "2026-05-31": 81,
       "2026-06-27": 55,
-      "2026-12-21": 44
+      "2026-12-22": 291,
+      "2026-12-21": 744
     }
   },
   {
@@ -138,18 +143,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/idr.openmicroscopy.org.ico",
     "slug": "idr-jupyter",
     "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "97.25%",
-    "uptimeWeek": "99.61%",
-    "uptimeMonth": "99.91%",
-    "uptimeYear": "99.99%",
-    "time": 538,
-    "timeDay": 1010,
+    "uptime": "99.94%",
+    "uptimeDay": "28.46%",
+    "uptimeWeek": "89.78%",
+    "uptimeMonth": "97.65%",
+    "uptimeYear": "99.80%",
+    "time": 539,
+    "timeDay": 0,
     "timeWeek": 796,
-    "timeMonth": 800,
-    "timeYear": 653,
+    "timeMonth": 805,
+    "timeYear": 654,
     "dailyMinutesDown": {
-      "2026-12-21": 40
+      "2026-12-22": 292,
+      "2026-12-21": 739
     }
   },
   {
@@ -158,16 +164,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/idr.openmicroscopy.org.ico",
     "slug": "idr-well-590686",
     "status": "down",
-    "uptime": "99.53%",
-    "uptimeDay": "97.59%",
-    "uptimeWeek": "99.66%",
-    "uptimeMonth": "99.92%",
-    "uptimeYear": "98.06%",
-    "time": 889,
-    "timeDay": 1212,
+    "uptime": "99.49%",
+    "uptimeDay": "28.79%",
+    "uptimeWeek": "89.83%",
+    "uptimeMonth": "97.66%",
+    "uptimeYear": "97.87%",
+    "time": 890,
+    "timeDay": 0,
     "timeWeek": 936,
-    "timeMonth": 940,
-    "timeYear": 931,
+    "timeMonth": 941,
+    "timeYear": 932,
     "dailyMinutesDown": {
       "2026-01-04": 330,
       "2026-01-05": 307,
@@ -194,7 +200,8 @@
       "2026-05-16": 592,
       "2026-10-11": 264,
       "2026-10-12": 592,
-      "2026-12-21": 35
+      "2026-12-22": 292,
+      "2026-12-21": 734
     }
   },
   {
@@ -203,15 +210,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/idr.openmicroscopy.org.ico",
     "slug": "idr-well-119093",
     "status": "down",
-    "uptime": "99.56%",
-    "uptimeDay": "97.92%",
-    "uptimeWeek": "99.70%",
-    "uptimeMonth": "99.93%",
-    "uptimeYear": "98.10%",
-    "time": 841,
-    "timeDay": 1158,
+    "uptime": "99.52%",
+    "uptimeDay": "29.12%",
+    "uptimeWeek": "89.87%",
+    "uptimeMonth": "97.67%",
+    "uptimeYear": "97.91%",
+    "time": 842,
+    "timeDay": 0,
     "timeWeek": 888,
-    "timeMonth": 918,
+    "timeMonth": 925,
     "timeYear": 919,
     "dailyMinutesDown": {
       "2026-01-04": 323,
@@ -240,7 +247,8 @@
       "2026-05-16": 592,
       "2026-10-11": 252,
       "2026-10-12": 587,
-      "2026-12-21": 30
+      "2026-12-22": 292,
+      "2026-12-21": 729
     }
   },
   {
@@ -249,16 +257,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/idr.openmicroscopy.org.ico",
     "slug": "idr-image-648950",
     "status": "down",
-    "uptime": "99.50%",
-    "uptimeDay": "98.26%",
-    "uptimeWeek": "99.75%",
-    "uptimeMonth": "99.94%",
-    "uptimeYear": "98.10%",
+    "uptime": "99.47%",
+    "uptimeDay": "29.46%",
+    "uptimeWeek": "89.92%",
+    "uptimeMonth": "97.68%",
+    "uptimeYear": "97.91%",
     "time": 874,
-    "timeDay": 1203,
+    "timeDay": 0,
     "timeWeek": 917,
-    "timeMonth": 984,
-    "timeYear": 944,
+    "timeMonth": 991,
+    "timeYear": 945,
     "dailyMinutesDown": {
       "2026-01-04": 333,
       "2026-01-05": 129,
@@ -284,7 +292,8 @@
       "2026-05-16": 590,
       "2026-10-12": 698,
       "2026-10-11": 298,
-      "2026-12-21": 25
+      "2026-12-22": 292,
+      "2026-12-21": 724
     }
   },
   {
@@ -293,15 +302,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/idr.openmicroscopy.org.ico",
     "slug": "idr-dataset-61",
     "status": "down",
-    "uptime": "99.54%",
-    "uptimeDay": "98.60%",
-    "uptimeWeek": "99.80%",
-    "uptimeMonth": "99.95%",
-    "uptimeYear": "98.19%",
+    "uptime": "99.50%",
+    "uptimeDay": "29.80%",
+    "uptimeWeek": "89.97%",
+    "uptimeMonth": "97.69%",
+    "uptimeYear": "98.00%",
     "time": 697,
-    "timeDay": 1144,
+    "timeDay": 0,
     "timeWeek": 844,
-    "timeMonth": 903,
+    "timeMonth": 909,
     "timeYear": 776,
     "dailyMinutesDown": {
       "2026-01-04": 312,
@@ -326,7 +335,8 @@
       "2026-05-16": 586,
       "2026-10-12": 121,
       "2026-10-11": 296,
-      "2026-12-21": 20
+      "2026-12-22": 292,
+      "2026-12-21": 719
     }
   },
   {
@@ -335,16 +345,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/idr.openmicroscopy.org.ico",
     "slug": "idr-phenotype-cmpo-0000393",
     "status": "down",
-    "uptime": "99.52%",
-    "uptimeDay": "98.93%",
-    "uptimeWeek": "99.85%",
-    "uptimeMonth": "99.96%",
-    "uptimeYear": "98.05%",
-    "time": 754,
-    "timeDay": 1268,
+    "uptime": "99.48%",
+    "uptimeDay": "30.13%",
+    "uptimeWeek": "90.02%",
+    "uptimeMonth": "97.70%",
+    "uptimeYear": "97.86%",
+    "time": 755,
+    "timeDay": 0,
     "timeWeek": 996,
-    "timeMonth": 1030,
-    "timeYear": 851,
+    "timeMonth": 1035,
+    "timeYear": 852,
     "dailyMinutesDown": {
       "2026-01-04": 275,
       "2026-01-05": 87,
@@ -372,7 +382,8 @@
       "2026-05-16": 585,
       "2026-10-11": 1013,
       "2026-10-12": 121,
-      "2026-12-21": 15
+      "2026-12-22": 292,
+      "2026-12-21": 714
     }
   },
   {
@@ -381,16 +392,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/idr.openmicroscopy.org.ico",
     "slug": "idr-gene-sgol-1",
     "status": "down",
-    "uptime": "99.45%",
-    "uptimeDay": "99.27%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "98.23%",
-    "time": 702,
-    "timeDay": 1253,
+    "uptime": "99.41%",
+    "uptimeDay": "30.47%",
+    "uptimeWeek": "90.07%",
+    "uptimeMonth": "97.71%",
+    "uptimeYear": "98.04%",
+    "time": 703,
+    "timeDay": 0,
     "timeWeek": 1165,
-    "timeMonth": 1068,
-    "timeYear": 815,
+    "timeMonth": 1074,
+    "timeYear": 816,
     "dailyMinutesDown": {
       "2026-01-04": 219,
       "2026-01-05": 88,
@@ -417,7 +428,8 @@
       "2026-05-16": 584,
       "2026-10-11": 308,
       "2026-10-12": 121,
-      "2026-12-21": 11
+      "2026-12-22": 292,
+      "2026-12-21": 709
     }
   },
   {
@@ -432,9 +444,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.07%",
     "time": 722,
-    "timeDay": 511,
+    "timeDay": 0,
     "timeWeek": 426,
-    "timeMonth": 403,
+    "timeMonth": 407,
     "timeYear": 751,
     "dailyMinutesDown": {
       "2026-03-10": 54,
@@ -452,15 +464,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "idr-tracking-system",
     "status": "down",
-    "uptime": "99.31%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "88.45%",
-    "uptimeMonth": "97.34%",
-    "uptimeYear": "98.09%",
-    "time": 841,
-    "timeDay": 1190,
+    "uptime": "99.28%",
+    "uptimeDay": "31.13%",
+    "uptimeWeek": "78.62%",
+    "uptimeMonth": "95.08%",
+    "uptimeYear": "97.91%",
+    "time": 842,
+    "timeDay": 0,
     "timeWeek": 743,
-    "timeMonth": 832,
+    "timeMonth": 837,
     "timeYear": 866,
     "dailyMinutesDown": {
       "2025-12-23": 30,
@@ -479,7 +491,8 @@
       "2026-11-10": 729,
       "2026-12-16": 660,
       "2026-12-15": 503,
-      "2026-12-21": 1
+      "2026-12-22": 292,
+      "2026-12-21": 700
     }
   }
 ]
